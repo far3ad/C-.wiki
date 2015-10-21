@@ -1,0 +1,1 @@
+convResult_t *thisIteration = (convResult_t *) malloc(sizeof( convResult_t) * EIS_NUM_BUFFER);
